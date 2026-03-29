@@ -1,0 +1,12 @@
+{
+  "name": "webhook-ntfy-server",
+  "version": "1.0.0",
+  "description": "Recebe webhook de gateway de pagamento e envia notificação push via ntfy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
